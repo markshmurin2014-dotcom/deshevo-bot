@@ -1,5 +1,5 @@
 {
- "offset": 389739409,
+ "offset": 389739410,
  "cands": {
   "d742bae9": {
    "id": "d742bae9",
@@ -15,8 +15,8 @@
   "d742bae9": {
    "text": "🔥 <b>Сухой корм FELIX Двойная Вкуснятина для кошек с птицей 1.3 кг</b>\n\nСкидка 28% — хорошая цена на этот товар. Успейте забрать, пока не подорожало.\n\n💰 <b>595 ₽</b> <s>827 ₽</s> (−28%)\n\n🛒 <a href=\"https://market.yandex.ru/cc/BoBZnY\">Купить на Яндекс Маркете</a>\n\n<i>Реклама</i>",
    "photo": "https://avatars.mds.yandex.net/get-mpic/20269687/pic0d75cdf4b1234fa947ea28bfe718ba39/orig",
-   "status": "draft",
-   "queued_at": 0
+   "status": "queued",
+   "queued_at": 1797133697.7550156
   }
  },
  "published": [],
