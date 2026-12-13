@@ -15,16 +15,20 @@
   "d742bae9": {
    "text": "🔥 <b>Сухой корм FELIX Двойная Вкуснятина для кошек с птицей 1.3 кг</b>\n\nСкидка 28% — хорошая цена на этот товар. Успейте забрать, пока не подорожало.\n\n💰 <b>595 ₽</b> <s>827 ₽</s> (−28%)\n\n🛒 <a href=\"https://market.yandex.ru/cc/BoBZnY\">Купить на Яндекс Маркете</a>\n\n<i>Реклама</i>",
    "photo": "https://avatars.mds.yandex.net/get-mpic/20269687/pic0d75cdf4b1234fa947ea28bfe718ba39/orig",
-   "status": "queued",
+   "status": "published",
    "queued_at": 1797133697.7550156
   }
  },
- "published": [],
+ "published": [
+  "2026-12-13 10:30"
+ ],
  "seen": [],
  "digest_date": "2026-12-13",
  "slots": {
   "date": "2026-12-13",
-  "done": []
+  "done": [
+   10
+  ]
  },
- "last_pub": 0
+ "last_pub": 1797147015.026191
 }
